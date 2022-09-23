@@ -1,1 +1,2 @@
-Fijne samenwerking:
+Van te voren had ik gehoopt om met een fijne samenwerking te werken daarom had ik ook ingevuld: Een Fijne samenwerking, dit heb ik ook gehad.
+We hebben er samen veel aan gewerkt, probeerde zo veel mogelijk allemaal op school te zijn. We hadden de taken verdeeld, ik had de taak als notulist dus ik heb alle schetsen gemaakt en heb alles getekend en geschreven. daarnaast natuurlijk ook geholpen met html, wiki en css 
